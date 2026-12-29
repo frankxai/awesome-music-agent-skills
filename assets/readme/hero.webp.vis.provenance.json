@@ -1,0 +1,23 @@
+{
+  "$schema": "https://frankx.ai/schemas/vis-provenance-sidecar.schema.json",
+  "asset_id": "awesome-music-agent-skills-readme-hero",
+  "image_path": "assets/readme/hero.webp",
+  "source_method": "crop-of-existing-generated-image",
+  "provider": "OpenAI",
+  "model": "ChatGPT image generation (exact model not recorded in the export)",
+  "prompt": null,
+  "prompt_note": "Not recovered. The image comes from the owner's ChatGPT export of 2026-11-28.",
+  "source_sha256": "0bef29a655d25a791a3790ca0443f9b6ef562416537d911b0076c9ae976b5e60",
+  "sha256": "93d0ee834ab51612e721d580dfe037892a17d9414995a4c3b32a71c74f2daad1",
+  "alt": "Mini Frank plays piano while two robots and a red lobster work the mixing controls",
+  "viewport": {
+    "width": 1600,
+    "height": 720
+  },
+  "rights_status": "generated-owned",
+  "rights": "All rights reserved, Frank Riemer. Not covered by the repository license. See assets/readme/NOTICE.md",
+  "agent": {
+    "coding_agent": "claude-code"
+  },
+  "timestamp": "2026-12-29T00:00:00Z"
+}

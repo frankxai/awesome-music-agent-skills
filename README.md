@@ -1,5 +1,9 @@
 # Awesome Music Agent Skills
 
+<p align="center">
+  <img src="assets/readme/hero.webp" width="100%" alt="Mini Frank plays piano while two robots and a red lobster work the mixing controls">
+</p>
+
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Link Check](https://github.com/frankxai/awesome-music-agent-skills/actions/workflows/link-checker.yml/badge.svg)](https://github.com/frankxai/awesome-music-agent-skills/actions/workflows/link-checker.yml)
 
@@ -134,6 +138,7 @@ Historical Hub-and-Spoke CTA stubs were removed on 2026-08-07. Stars and Gumroad
 
 [MIT](LICENSE)
 
+The character artwork in this README is not covered by the repository license. See the [artwork notice](assets/readme/NOTICE.md).
 
 ## Music production reference
 
