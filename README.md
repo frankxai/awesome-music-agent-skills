@@ -138,6 +138,7 @@ Historical Hub-and-Spoke CTA stubs were removed on 2026-08-07. Stars and Gumroad
 
 [MIT](LICENSE)
 
+The character artwork in this README is not covered by the repository license. See the [artwork notice](assets/readme/NOTICE.md).
 
 ## Music production reference
 
