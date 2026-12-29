@@ -1,5 +1,9 @@
 # Awesome Music Agent Skills
 
+<p align="center">
+  <img src="assets/readme/hero.webp" width="100%" alt="Mini Frank plays piano while two robots and a red lobster work the mixing controls">
+</p>
+
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Link Check](https://github.com/frankxai/awesome-music-agent-skills/actions/workflows/link-checker.yml/badge.svg)](https://github.com/frankxai/awesome-music-agent-skills/actions/workflows/link-checker.yml)
 
